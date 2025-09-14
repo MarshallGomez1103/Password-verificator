@@ -5,9 +5,130 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+
+
+  background: linear-gradient(to right, #f5e9af, #caefc1);
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+.box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0 auto;
+
+  align-items: center;
+  min-height: 100vh;
+}
+
+.box2 {
+  border: 1px solid black;
+  border-radius: 12px;
+  padding: 10px;
+  background: linear-gradient(to left, #f5e9af, #caefc1);
+  transition: all .5s;
+}
+
+.box2:hover{
+  transform: scale(1.1);
+}
+
+.titulo{
+  pointer-events: none;
+}
+
+.entrada{
+  pointer-events: none;
+}
+
+.cajita{
+  border-radius: 10px;
+  border: black solid 1px;
+}
+
+@media (max-width: 768px) {
+  .box {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 100vw;
+    box-sizing: border-box;
+  }
+
+  .box2 {
+    width: 80%;
+    max-width: 400px;
+    margin: 20px auto;
+    box-sizing: border-box;
+  }
+
+  .titulo {
+    font-size: 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .entrada {
+    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .cajita {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* Celulares pequeños */
+@media (max-width: 480px) {
+  .box2 {
+    width: 95%;
+    padding: 15px;
+    max-width: 95vw;
+    box-sizing: border-box;
+  }
+
+  .titulo {
+    font-size: 18px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .entrada {
+    display: block;   /* Pone el texto arriba del input */
+    margin-bottom: 5px;
+    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .cajita {
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+
+@media (min-width: 481px) and (max-width: 900px) {
+  .box2 {
+    width: 90%;
+    max-width: 500px;
+    margin: 30px auto;
+    box-sizing: border-box;
+  }
+  .titulo {
+    font-size: 22px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .entrada, .cajita {
+    width: 100%;
+    box-sizing: border-box;
+  }
 }
